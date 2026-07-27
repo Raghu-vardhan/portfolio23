@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import rvimg from "../assets/img/rvimg.JPG";
+import rvimg from "../assets/img/rvimg.png";
 import Raghu from "../assets/img/Raghu.pdf";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';

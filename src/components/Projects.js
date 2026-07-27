@@ -9,7 +9,6 @@ import rithyam from "../assets/img/rithyam.png";
 import lumora from "../assets/img/lumora.png";
 import libuna from "../assets/img/libuna.png";
 import kyndskin from "../assets/img/kyndskin.png";
-import mingo from "../assets/img/mingo.png";
 import gonutriline from "../assets/img/gonutriline.png";
 import colorsharp2 from "../assets/img/color-sharp2.png";
 import cals from "../assets/img/cals.JPG";
@@ -58,12 +57,7 @@ export const Projects = () => {
       imgUrl: gonutriline,
       demo:'https://gonutriline.com/',
     },
-     {
-      title: "Mingo",
-      description: "mingo is a nutrition brand offering health supplements with suplement medicine",
-      imgUrl: mingo,
-      demo:'https://heymingo.com/',
-    },
+
     {
       title: "Kyndskin",
       description: "Skincare brand offering a wide range of skincare products with natural ingredients",
@@ -166,12 +160,7 @@ export const Projects = () => {
       imgUrl: gonutriline,
       demo:'https://gonutriline.com/',
     },
-     {
-      title: "Mingo",
-      description: "mingo is a nutrition brand offering health supplements with suplement medicine",
-      imgUrl: mingo,
-      demo:'https://heymingo.com/',
-    },
+
     {
       title: "Kyndskin",
       description: "Skincare brand offering a wide range of skincare products with natural ingredients",
