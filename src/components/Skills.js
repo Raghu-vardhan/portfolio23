@@ -5,6 +5,7 @@ import javascript from "../assets/img/javascript.png";
 import github from "../assets/img/github.png";
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
+import react from '../assets/img/react.png';
 // import arrow1 from "../assets/img/arrow1.svg";
 // import arrow2 from "../assets/img/arrow2.svg";
 import colorSharp from "../assets/img/color-sharp.png"
@@ -51,6 +52,9 @@ export const Skills = () => {
                             </div>
                             <div className="item">
                                 <img src={shopify} alt="logo" />
+                            </div>
+                            <div className="item">
+                                <img src={react} alt="no " />
                             </div>
                             <div className="item">
                                 <img src={github} alt="no " />
