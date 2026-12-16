@@ -147,7 +147,7 @@ export const Projects = () => {
       title: "Irorun",
       description: "Irorun is a lifestyle brand offering a wide range of colthing gyms and other lifestyle products",
       imgUrl: irorun,
-      demo:'https://www.irorun.com/',
+      demo:'https://www.irorun.in/',
     },
      {
       title: "justrugs",
